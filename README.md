@@ -10,6 +10,7 @@
 ## ✨ Experience
 - Built multiple small C and C++ projects using Object Oriented programming. 
 - Developed GUI applications using Java Swing.
+- Developed application using Python and Flet.
 ## 🌱 Currently learning 
 - Python for data analysis and scientific computation.
 - Core concepts in computational biology .
