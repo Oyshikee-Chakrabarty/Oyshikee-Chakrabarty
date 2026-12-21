@@ -3,7 +3,7 @@
 🧬I am an Aspiring Programmer and want to work in Computational Biology| Bridging Biology and Code .
 
 ## 🚀 Skills 
-- C and C++(OOP and problem solving).
+- C and C++(OOP and problem solving)
 - Working and Learning Java (Swing GUI development)
 - Python(learning for scientific computing)
 
